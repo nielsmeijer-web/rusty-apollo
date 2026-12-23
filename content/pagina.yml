@@ -1,0 +1,38 @@
+# Vaste teksten per onderdeel van de pagina, van boven naar beneden.
+menu:
+  band: Band
+  muziek: Muziek
+  video: Video
+  pers: Pers
+  boeken: Boekingen
+
+hero:
+  foto: /images/bandfoto.webp
+  fotoKlein: /images/bandfoto-800.webp
+  fotoOmschrijving: De vijf leden van Rusty Apollo kijken met grote ogen omhoog
+  boekKnop: Boekingen
+
+band:
+  titel: Een zelfgefabriceerde vijftrapsraket
+  tekst: >-
+    In het voorjaar van 2014 vonden vijf muzikanten uit de Amsteldelta elkaar in
+    een gedeelde liefde voor klassieke blues. Het bekende werk krijgt een eigen
+    Rusty Apollo-bewerking en wordt afgewisseld met eigen nummers in dezelfde stijl.
+
+muziek:
+  titel: Discografie
+  link: Open in Spotify
+
+video:
+  titel: Video
+  link: Alle video’s op YouTube
+  linkUrl: https://www.youtube.com/@rustyapollo6002/videos
+
+pers:
+  titel: De pers over Rusty Apollo
+
+boeken:
+  titel: Boek Rusty Apollo
+  mailKnop: Mail de band
+  mailOnderwerp: Boeking Rusty Apollo
+  belKnop: Bel

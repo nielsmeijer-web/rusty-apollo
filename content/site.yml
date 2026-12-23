@@ -1,0 +1,37 @@
+# Algemene gegevens van de band. Contact en kanalen hoef je alleen hier aan te passen.
+naam: Rusty Apollo
+url: http://www.rustyapollo.com
+
+# Voor Google en voor het delen van een link
+titel: Rusty Apollo, bluesband uit Amsterdam
+omschrijving: Rusty Apollo is een vijfkoppige bluesband uit Amsterdam. Klassieke blues van Howlin' Wolf, Muddy Waters en Taj Mahal in eigen bewerking, en eigen nummers.
+deelTekst: Vijfkoppige bluesband uit Amsterdam.
+deelAfbeelding: /images/deel.jpg
+genre: Blues
+plaats: Amsterdam
+opgericht: "2014"
+
+logo: /images/logo.svg
+
+email: rusty2@xs4all.nl
+telefoon: 06 180 196 86
+
+# bovenaan = knop onder de bandfoto, onderaan = link bij de contactgegevens
+kanalen:
+  - naam: Spotify
+    url: https://open.spotify.com/artist/1ULLqKyiFAQmpK62bitdjT
+    bovenaan: true
+    onderaan: true
+  - naam: YouTube
+    url: https://www.youtube.com/@rustyapollo6002
+    bovenaan: false
+    onderaan: true
+  - naam: Facebook
+    url: https://www.facebook.com/rustyapollo/
+    bovenaan: true
+    onderaan: true
+  # TODO: vervang door het adres van de band, dit is de algemene startpagina
+  - naam: Instagram
+    url: https://www.instagram.com/
+    bovenaan: true
+    onderaan: false
