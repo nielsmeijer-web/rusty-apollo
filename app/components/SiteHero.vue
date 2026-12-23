@@ -7,7 +7,7 @@ defineProps<{ site: SiteCollectionItem, hero: PaginaCollectionItem['hero'] }>()
 <template>
   <header class="hero">
     <h1 class="logo">
-      <img :src="site.logo" width="616" height="531" :alt="site.titel">
+      <img :src="site.logo" width="757" height="390" :alt="site.titel">
     </h1>
 
     <img

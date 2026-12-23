@@ -16,6 +16,6 @@ defineProps<{ site: SiteCollectionItem, boeken: PaginaCollectionItem['boeken'] }
         <a :href="kanaal.url" target="_blank" rel="noopener">{{ kanaal.naam }}</a>
       </li>
     </ul>
-    <img class="endlogo" :src="site.logo" width="616" height="531" loading="lazy" alt="">
+    <img class="endlogo" :src="site.logo" width="757" height="390" loading="lazy" alt="">
   </footer>
 </template>
