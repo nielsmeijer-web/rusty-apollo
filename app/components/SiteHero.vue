@@ -22,7 +22,7 @@ defineProps<{ site: SiteCollectionItem, hero: PaginaCollectionItem['hero'] }>()
     >
 
     <div class="actions">
-      <a v-for="kanaal in site.kanalen.filter(k => k.bovenaan)" :key="kanaal.naam" class="button" :href="kanaal.url">{{ kanaal.naam }}</a>
+      <a v-for="kanaal in site.kanalen.filter(k => k.bovenaan)" :key="kanaal.naam" class="button" :href="kanaal.url" target="_blank" rel="noopener">{{ kanaal.naam }}</a>
       <a class="button" href="#boeken">{{ hero.boekKnop }}</a>
     </div>
   </header>

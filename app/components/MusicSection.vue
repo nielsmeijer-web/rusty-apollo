@@ -19,7 +19,7 @@ defineProps<{ muziek: PaginaCollectionItem['muziek'], albums: AlbumsCollectionIt
           :height="640"
         />
         <h3>{{ album.titel }}</h3>
-        <p>{{ album.jaar }}. <a :href="album.spotify">{{ muziek.link }}</a></p>
+        <p>{{ album.jaar }}. <a :href="album.spotify" target="_blank" rel="noopener">{{ muziek.link }}</a></p>
       </li>
     </ul>
   </section>

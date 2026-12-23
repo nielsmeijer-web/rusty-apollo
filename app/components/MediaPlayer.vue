@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // Spotify and YouTube load only after a click, so visitors get no third-party
 // cookies up front.
-defineProps<{
+const props = defineProps<{
   src: string
   title: string
   label: string
@@ -11,11 +11,14 @@ defineProps<{
   height: number
 }>()
 
-const playing = ref(false)
+// Shared by all players: starting one puts the others back to their picture,
+// which removes their iframe and so stops the sound.
+const active = useState<string | null>('active-player', () => null)
+const playing = computed(() => active.value === props.src)
 const frame = useTemplateRef<HTMLIFrameElement>('frame')
 
 async function play() {
-  playing.value = true
+  active.value = props.src
   await nextTick()
   frame.value?.focus()
 }

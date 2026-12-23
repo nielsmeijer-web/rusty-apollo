@@ -21,6 +21,6 @@ defineProps<{ video: PaginaCollectionItem['video'], videos: VideosCollectionItem
         <h3>{{ item.titel }}</h3>
       </li>
     </ul>
-    <p><a :href="video.linkUrl">{{ video.link }}</a></p>
+    <p><a :href="video.linkUrl" target="_blank" rel="noopener">{{ video.link }}</a></p>
   </section>
 </template>

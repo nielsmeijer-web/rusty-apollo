@@ -13,7 +13,7 @@ defineProps<{ site: SiteCollectionItem, boeken: PaginaCollectionItem['boeken'] }
     </div>
     <ul class="links">
       <li v-for="kanaal in site.kanalen.filter(k => k.onderaan)" :key="kanaal.naam">
-        <a :href="kanaal.url">{{ kanaal.naam }}</a>
+        <a :href="kanaal.url" target="_blank" rel="noopener">{{ kanaal.naam }}</a>
       </li>
     </ul>
     <img class="endlogo" :src="site.logo" width="616" height="531" loading="lazy" alt="">
