@@ -150,7 +150,16 @@ button:hover .play { background: var(--white); }
 
 .videos { margin: 2.25rem 0 2rem; display: grid; gap: 1.75rem 1.25rem; }
 .videos h3 { margin-top: .75rem; }
-@media (min-width: 700px) { .videos { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 700px) {
+  .videos { grid-template-columns: repeat(6, 1fr); }
+  .videos li { grid-column: span 3; }
+  .videos li:first-child { grid-column: 1 / -1; }
+  .videos li:first-child h3 { font-size: 1.25em; }
+}
+@media (min-width: 1000px) {
+  .videos li:first-child { grid-column: span 4; grid-row: span 2; }
+  .videos li:nth-child(2), .videos li:nth-child(3) { grid-column: span 2; }
+}
 
 /* Press */
 .press { background: var(--wall); }

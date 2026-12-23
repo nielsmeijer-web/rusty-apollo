@@ -35,7 +35,7 @@ Alle inhoud staat in `content/`, los van de code.
 | `pagina.yml` | Menu, koppen, intro, knoppen, bandfoto |
 | `leden/` | Eén bestand per bandlid |
 | `albums/` | Eén bestand per album, met Spotify-link |
-| `videos/` | Eén bestand per video, met YouTube-link |
+| `videos/` | Eén bestand per video, met YouTube-link; de eerste staat groot |
 | `pers/` | Eén bestand per citaat; het eerste staat groot |
 
 Het nummer vooraan de bestandsnaam bepaalt de volgorde. Iets toevoegen: kopieer een bestaand bestand, geef het een nieuw nummer en pas de inhoud aan. Afbeeldingen gaan in `public/images/`.
