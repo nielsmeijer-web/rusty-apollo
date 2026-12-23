@@ -4,6 +4,9 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
   telemetry: false,
 
+  // Rendered once at build time; the server only hands out the finished page
+  routeRules: { '/': { prerender: true } },
+
   content: {
     // Uses the SQLite built into Node, so there is no native package to compile
     experimental: { sqliteConnector: 'native' },

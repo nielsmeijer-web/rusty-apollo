@@ -12,7 +12,18 @@ npm run dev        # http://localhost:3000, ververst bij elke wijziging
 npm run generate   # maakt de site klaar voor hosting in .output/public
 ```
 
-`.output/public` bevat gewone bestanden en kan op elke webhosting, in de hoofdmap van het domein.
+## Online zetten
+
+**Laravel Cloud (of een andere Node-server)**
+
+- Build commands: `npm ci --audit false` en `npm run build`
+- Start command: `node .output/server/index.mjs`
+
+Gebruik hier niet `npm run generate`: dat maakt geen server en dan start de app niet.
+
+**Gewone webhosting**
+
+Draai `npm run generate` en upload de inhoud van `.output/public` naar de hoofdmap van het domein.
 
 ## Teksten aanpassen
 
@@ -29,7 +40,7 @@ Alle inhoud staat in `content/`, los van de code.
 
 Het nummer vooraan de bestandsnaam bepaalt de volgorde. Iets toevoegen: kopieer een bestaand bestand, geef het een nieuw nummer en pas de inhoud aan. Afbeeldingen gaan in `public/images/`.
 
-Na een wijziging opnieuw `npm run generate` draaien en `.output/public` uploaden.
+Een wijziging staat pas online na een nieuwe build: bij Laravel Cloud door opnieuw te deployen, bij gewone webhosting door opnieuw te genereren en te uploaden.
 
 ## Ontwerp
 
