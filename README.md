@@ -31,7 +31,7 @@ Alle inhoud staat in `content/`, los van de code.
 
 | Bestand | Inhoud |
 | --- | --- |
-| `site.yml` | Mailadres, telefoon, Spotify/Facebook/Instagram/YouTube, tekst voor Google |
+| `site.yml` | Mailadres, telefoon, Spotify/Facebook/YouTube, tekst voor Google |
 | `pagina.yml` | Menu, koppen, intro, knoppen, bandfoto |
 | `leden/` | Eén bestand per bandlid |
 | `albums/` | Eén bestand per album, met Spotify-link |

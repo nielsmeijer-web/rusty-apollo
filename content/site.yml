@@ -30,8 +30,3 @@ kanalen:
     url: https://www.facebook.com/rustyapollo/
     bovenaan: true
     onderaan: true
-  # TODO: vervang door het adres van de band, dit is de algemene startpagina
-  - naam: Instagram
-    url: https://www.instagram.com/
-    bovenaan: true
-    onderaan: false

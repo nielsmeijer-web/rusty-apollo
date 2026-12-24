@@ -93,10 +93,12 @@ section, footer { padding: clamp(3.5rem, 7vw, 5.5rem) var(--edge); }
 }
 .actions { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; width: 100%; padding: 0 1.25rem; }
 .actions .button { padding: .45rem 1rem; text-align: center; }
+.actions .button:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 @media (min-width: 640px) {
   .hero { --logo: clamp(5rem, 14svh, 8.5rem); --rest: 11.25rem; }
-  .actions { grid-template-columns: repeat(4, 1fr); width: var(--column); padding: 0; }
+  .actions { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; width: var(--column); padding: 0; }
+  .actions .button:last-child:nth-child(odd) { grid-column: auto; }
 }
 /* Phones on their side */
 @media (max-height: 500px) {
